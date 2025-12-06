@@ -1,0 +1,11 @@
+version: 2
+
+models:
+  - name: plays
+    columns:
+      - name: game_play_id
+        type: string
+        description: "The unique identifier for a play in a game"
+        tests:
+          - not_null
+          - unique
